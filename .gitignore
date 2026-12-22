@@ -1,0 +1,8 @@
+# Fichiers générés par Gradle et l'IDE
+build/
+bin/
+.gradle/
+*.class
+*.zip
+.idea/
+.vscode/
